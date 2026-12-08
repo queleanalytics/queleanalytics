@@ -84,7 +84,7 @@ education:   MSc Statistics · BSc Mathematics (Université Louis Pasteur, Stras
 
 ### 🛠️ Building
 - 🤖 **GenAI claims triage**: RAG pipeline in R (synthetic data)  
-- 🔌 **Churn dashboard** for retail banking: flexdashboard / Shiny (synthetic data)  
+- 🔌 **Churn dashboard** for retail banking: flexdashboard / Shiny (with generation of synthetic data)  
 - ☁️ **OCI GenAI** services & multi-agent RAG pipelines  
 - 📦 Open-source **AI Agents** project collections  
 
