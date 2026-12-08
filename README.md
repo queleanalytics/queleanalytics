@@ -8,19 +8,10 @@
 
 
 ####   Analytics Transformation Leader 
-
+<div align="center">
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&height=50&lines=Lead +Data+scientist;
-AI+%26+GenAI+Strategy ;
-Building+AI+%26+GenAI+at+Scale;
-Machine+Learning+Adoption;
-Data+Driven+Business+Growth;
-Financial+ Services+%26 +Insurance;
-pharmaceutical+R+%26+D;
-any+kind+of+industry;
-" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&height=50&lines=Lead+Data+Scientist;AI+%26+GenAI+Strategy;Building+AI+%26+GenAI+at+Scale;Machine+Learning+Adoption;Data+Driven+Business+Growth;Financial+Services+%26+Insurance;Pharmaceutical+R%26D;Any+kind+of+industry" alt="Typing SVG" />
 </a>
-
 </div>
 
 <!-- ============================================================ -->
