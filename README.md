@@ -40,9 +40,9 @@
 
 </div>
 
-<table>
+<table width="100%">
 <tr>
-<td width="60%" valign="top">
+<td width="68%" valign="top">
 
 ## 👋 Who I Am
 
@@ -53,7 +53,7 @@ I’m always eager to connect with fellow innovators and organizations looking t
 If you’re exploring how advanced analytics can drive your next strategic initiative, feel free to reach out!
 
 </td>
-<td width="40%" valign="top">
+<td width="32%" valign="top">
 
 ## ⚡ At a Glance
 
