@@ -53,7 +53,7 @@ I’m always eager to connect with fellow innovators and organizations looking t
 If you’re exploring how advanced analytics can drive your next strategic initiative, feel free to reach out!
 
 </td>
-<td width="32%" valign="top">
+<td width="40%" valign="top">
 
 ## ⚡ At a Glance
 
