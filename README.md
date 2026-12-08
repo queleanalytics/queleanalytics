@@ -46,8 +46,7 @@
 
 ## 👋 Who I Am
 
-I'm **Maurice TEKO**—**Data Scientist**  with **15+ years** of specialized AI/ML experience building enterprise-grade, scalable systems.
-
+I'm **Maurice TEKO**—**Data Scientist**  with **15+ years** of specialized AI/ML experience building enterprise-grade, scalable systems.  
 My experience spans diverse sectors, from **financial services** and **insurance** to **pharmaceutical R&D**, always with a focus on delivering measurable impact.
 I’m always eager to connect with fellow innovators and organizations looking to harness the power of data.  
 If you’re exploring how advanced analytics can drive your next strategic initiative, feel free to reach out!
