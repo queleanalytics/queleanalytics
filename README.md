@@ -42,7 +42,7 @@
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td width="70%" valign="top">
 
 ## 👋 Who I Am
 
@@ -50,7 +50,7 @@ I'm **Maurice TEKO**—**Data Scientist**  with **15+ years** of specialized AI/
 If you’re exploring how advanced analytics can drive your next strategic initiative, feel free to reach out!
 
 </td>
-<td width="50%" valign="top">
+<td width="30%" valign="top">
 
 ## ⚡ At a Glance
 
