@@ -117,17 +117,17 @@ education:   MSc Statistics · BSc Mathematics (Université Louis Pasteur, Stras
 
 
 <div align="center">
-  <img src="./icons/python.svg" alt="python" width="58" height="58" />
+  <img src="./python.svg" alt="python" width="58" height="58" />
   &nbsp;&nbsp;
-  <img src="./icons/rstudio.svg" alt="rstudio" width="58" height="58" />
+  <img src="./rstudio.svg" alt="rstudio" width="58" height="58" />
   &nbsp;&nbsp;
-  <img src="./icons/databricks.svg" alt="databricks" width="58" height="58" />
+  <img src="./databricks.svg" alt="databricks" width="58" height="58" />
   &nbsp;&nbsp;
-  <!-- <img src="./icons/aws.svg" alt="aws" width="58" height="58" /> -->
+  <!-- <img src="./aws.svg" alt="aws" width="58" height="58" /> -->
   <!-- &nbsp;&nbsp; -->
-  <img src="./icons/docker.svg" alt="docker" width="58" height="58" />
+  <img src="./docker.svg" alt="docker" width="58" height="58" />
   &nbsp;&nbsp;
-  <img src="./icons/kubernetes.svg" alt="kubernetes" width="58" height="58" />
+  <img src="./kubernetes.svg" alt="kubernetes" width="58" height="58" />
   &nbsp;&nbsp;
 </div>
 
