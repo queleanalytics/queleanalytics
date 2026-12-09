@@ -99,10 +99,10 @@ education:   MSc Statistics · BSc Mathematics (Université Louis Pasteur, Stras
 - 📈  **GSK Biologicals**: biostatistics on 10+ vaccine programs (TB, HIV, dengue, pandemic flu)
 
 ### 🌱 Learning & Exploring
-- ⚛️ **Quantum Machine Learning** 
+- ⚛️ **LLMs & agents** that query data and automate workflows
 - 🧠 **AI Agent Orchestration** & reasoning patterns
-<!-- - 🔬 RLHF / DPO / GRPO **fine-tuning** at scale -->
-<!-- - 📈 Cost-aware **inference routing** & model distillation -->
+- 🔬 **AI Fluency & Workflow Automation** 
+- 📈 **Cybersecurity & Systems Thinking** 
 
 </td>
 </tr>
