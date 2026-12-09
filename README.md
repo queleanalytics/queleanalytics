@@ -86,7 +86,9 @@ education:   MSc Statistics · BSc Mathematics (Université Louis Pasteur, Stras
 - 🤖 **GenAI claims triage**: RAG pipeline in R (synthetic data)  
 - 🔌 **Churn dashboard** for retail banking: flexdashboard / Shiny (with generation of synthetic data)  
 - ☁️ **OCI GenAI** services & multi-agent RAG pipelines  
-- 📦 Open-source **AI Agents** project collections  
+- 📦 Open-source **AI Agents** project collections
+- 📈 **Cybersecurity & Systems Thinking**
+- 🔬 **AI Fluency & Workflow Automation**
 
 </td>
 <td width="50%" valign="top">
@@ -101,8 +103,8 @@ education:   MSc Statistics · BSc Mathematics (Université Louis Pasteur, Stras
 ### 🌱 Learning & Exploring
 - ⚛️ **LLMs & agents** that query data and automate workflows
 - 🧠 **AI Agent Orchestration** & reasoning patterns
-- 🔬 **AI Fluency & Workflow Automation** 
-- 📈 **Cybersecurity & Systems Thinking** 
+ 
+
 
 </td>
 </tr>
