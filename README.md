@@ -89,6 +89,8 @@ education:   MSc Statistics · BSc Mathematics (Université Louis Pasteur, Stras
 - 📦 Open-source **AI Agents** project collections
 - 📈 **Cybersecurity & Systems Thinking**
 - 🔬 **AI Fluency & Workflow Automation**
+- ⚛️ **LLMs & agents** that query data and automate workflows
+- 🧠 **AI Agent Orchestration** & reasoning patterns
 
 </td>
 <td width="50%" valign="top">
@@ -99,12 +101,6 @@ education:   MSc Statistics · BSc Mathematics (Université Louis Pasteur, Stras
 - 🧠 **Yuzzu (AXA Group)**: customer churn models and portfolio dashboards
 - 🔬 **AG Insurance**: multilingual NLP (FR/NL/EN) in production, before modern LLMs
 - 📈  **GSK Biologicals**: biostatistics on 10+ vaccine programs (TB, HIV, dengue, pandemic flu)
-
-### 🌱 Learning & Exploring
-- ⚛️ **LLMs & agents** that query data and automate workflows
-- 🧠 **AI Agent Orchestration** & reasoning patterns
- 
-
 
 </td>
 </tr>
