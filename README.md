@@ -74,9 +74,9 @@ education:   MSc Statistics · BSc Mathematics (Université Louis Pasteur, Stras
 ---
 
 <!-- ============================================================ -->
-<!--                  CURRENTLY BUILDING / LEARNING               -->
+<!--                  CURRENTLY BUILDING / TRACK RECORD               -->
 <!-- ============================================================ -->
-## 🔭 Currently Building & Learning
+## 🔭 Currently Building & Track record
 
 <table>
 <tr>
